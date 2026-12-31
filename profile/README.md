@@ -6,4 +6,4 @@ Panjir connects apps and AI agents to your services. You can set one approval ru
 
 For example, a refund request could start in a support app or with an AI agent. Both can reach the same refund operation and require the same approval.
 
-[Endpin](https://endpin.co/) is developing Panjir as a Rust framework that runs inside an application. Panjir Cloud is a planned managed service.
+[Endpin](https://endpin.co/) is building Panjir on [OpenBindings](https://github.com/openbindings). Panjir will run those connections in the cloud and keep a record of each request and approval.
